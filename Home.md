@@ -1,0 +1,1 @@
+![Screen shot of app on ios simulator](https://github.com/gayounglee57/dyingApp/blob/master/dyingApp.png)
